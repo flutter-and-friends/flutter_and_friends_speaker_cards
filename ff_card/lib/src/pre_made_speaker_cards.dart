@@ -88,16 +88,35 @@ enum PreMadeSpeakerCards implements PreMadeCardData {
       talkTitle: 'Architecting for 15 Million Users',
     ),
   ),
-  pavel(
+  filip(
     Presentation(
       host: Host(
-        name: 'Pavel Sulimau',
-        title: 'Lead Software Engineer',
-        photo: 'Pavel Sulimau.jpeg',
-        socialText: 'https://pasul.dev/',
-        socialUrl: 'https://pasul.dev/',
+        name: 'Filip Hracek',
+        title: 'Freelance OS & Game Developer',
+        photo: 'Filip Hracek.jpg',
+        socialText: '@filiphracek',
+        socialUrl: 'https://x.com/filiphracek',
       ),
-      talkTitle: 'Code Quality Gates for Large-Scale Flutter Apps',
+      talkTitle: 'The Boring Keynote',
+    ),
+  ),
+  ivanna(
+    Workshop(
+      host: Host(
+        name: 'Ivanna Kaceviča',
+        title: 'Lead Software Engineer',
+        photo: 'Ivanna Kaceviča.png',
+        socialText: '@ivannahere',
+        socialUrl: 'https://x.com/ivannahere',
+      ),
+      coHost: Host(
+        name: 'Esra Kadah',
+        title: 'Senior Flutter Engineer, Author, Community Lead @Antigua Mobile',
+        photo: 'Esra Kadah.jpg',
+        socialText: '@esratech',
+        socialUrl: 'https://x.com/esratech',
+      ),
+      talkTitle: 'Flutter Vibes Only: Join Us for the Flutter Vibe-Coding Workshop',
     ),
   ),
   akanksha(

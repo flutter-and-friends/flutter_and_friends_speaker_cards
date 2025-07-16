@@ -1,6 +1,18 @@
 import 'package:ff_card/ff_card.dart';
 
 enum SponsorCards implements PreMadeCardData {
+  rebelAppStudio(
+    name: 'Rebel App Studio',
+    logo: 'rebelappstudio.png',
+    url: 'https://rebelappstudio.com/',
+    sponsorLevel: SponsorLevel.streaming,
+  ),
+  serverpod(
+    name: 'Serverpod',
+    logo: 'serverpod.png',
+    url: 'https://serverpod.dev/',
+    sponsorLevel: SponsorLevel.gold,
+  ),
   flutter(
     name: 'Flutter',
     logo: 'flutter.png',
@@ -36,12 +48,6 @@ enum SponsorCards implements PreMadeCardData {
     logo: 'leancode.png',
     url: 'https://leancode.co/',
     sponsorLevel: SponsorLevel.gold,
-  ),
-  rebelAppStudio(
-    name: 'Rebel App Studio',
-    logo: 'rebelappstudio.png',
-    url: 'https://rebelappstudio.com/',
-    sponsorLevel: SponsorLevel.streaming,
   ),
   blueFire(
     name: 'Blue Fire',
