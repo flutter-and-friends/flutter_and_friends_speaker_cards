@@ -111,241 +111,45 @@ enum PreMadeSpeakerCards implements PreMadeCardData {
       ),
       coHost: Host(
         name: 'Esra Kadah',
-        title: 'Senior Flutter Engineer, Author, Community Lead @Antigua Mobile',
+        title:
+            'Senior Flutter Engineer, Author, Community Lead @Antigua Mobile',
         photo: 'Esra Kadah.jpg',
         socialText: '@esratech',
         socialUrl: 'https://x.com/esratech',
       ),
-      talkTitle: 'Flutter Vibes Only: Join Us for the Flutter Vibe-Coding Workshop',
-    ),
-  ),
-  akanksha(
-    Presentation(
-      host: Host(
-        name: 'Akanksha Singh',
-        title: 'Software Engineer',
-        photo: 'Akanksha Singh.jpg',
-        socialText: '@coder_jedi',
-        socialUrl: 'https://twitter.com/coder_jedi',
-      ),
-      talkTitle: 'Automating Accessibility Adoption in Flutter using Gemini AI',
-    ),
-  ),
-  darja(
-    Presentation(
-      host: Host(
-        name: 'Darja Orlova',
-        title: 'Creator of NativePal',
-        photo: 'Darja Orlova.png',
-        socialText: '@dariadroid',
-        socialUrl: 'https:/),/twitter.com/dariadroid',
-      ),
       talkTitle:
-          'Zero runtime errors: Exploring Static Code Analysis techniques in Flutter',
-    ),
-  ),
-  kilian(
-    Presentation(
-      host: Host(
-        name: 'Kilian Schulte',
-        title: 'Flutter Engineer',
-        photo: 'Kilian Schulte.jpeg',
-        socialText: '@schultek_dev',
-        socialUrl: 'https://twitter.com/schultek_dev',
-      ),
-      talkTitle: 'Inside Jaspr: Building a Dart web framework from scratch',
-    ),
-  ),
-  luan(
-    Presentation(
-      host: Host(
-        name: 'Luan Nico',
-        title: 'Software Craftsman',
-        photo: 'Luan Nico.jpg',
-        socialText: 'https://luan.xyz/',
-        socialUrl: 'https://luan.xyz/',
-      ),
-      talkTitle: 'Making a 3D game with Flutter and Flame',
-    ),
-  ),
-  majid(
-    Presentation(
-      host: Host(
-        name: 'Majid Hajian',
-        title: 'Author',
-        photo: 'Majid Hajian.png',
-        socialText: '@mhadaily',
-        socialUrl: 'https://twitter.com/mhadaily',
-      ),
-      talkTitle: 'Practical Design Patterns for Flutter Development',
-    ),
-  ),
-  communityPlan(
-    Workshop(
-      host: Host(
-        name: 'Simon Lightfoot',
-        title: 'CTO @ DevAngels',
-        photo: 'Simon Lightfoot.jpeg',
-        socialText: '@devangelslondon',
-        socialUrl: 'https://twitter.com/devangelslondon',
-      ),
-      talkTitle:
-          'Flutter in the year 2044: Discussing a community plan for Flutter’s next 20 years',
+          'Flutter Vibes Only: Join Us for the Flutter Vibe-Coding Workshop',
     ),
   ),
   slava(
     Presentation(
       host: Host(
-        name: 'Vyacheslav "Slava" Egorov',
-        title: 'Uber-TL of Dart',
+        name: 'Slava Egorov',
+        title: 'Senior Staff Software Engineer @ Google',
         photo: 'Slava Egorov.jpg',
         socialText: '@mraleph',
-        socialUrl: 'https:/),/x.com/mraleph',
+        socialUrl: 'https://x.com/mraleph',
       ),
-      talkTitle:
-          'Learning something about Dart performance by optimizing jsonDecode',
+      talkTitle: 'What is an Isolate anyway?',
     ),
   ),
-  craig(
-    Presentation(
-      host: Host(
-        name: 'Craig Labenz',
-        title: 'Developer Relations Engineer at Google',
-        photo: 'Craig.jpeg',
-        socialText: '@craig_labenz',
-        socialUrl: 'https://x.com/craig_labenz',
-      ),
-      talkTitle: 'Keynote - Empathetic Flutter',
-    ),
-  ),
-  michal(
-    Presentation(
-      host: Host(
-        name: 'Michał Gapiński',
-        title: 'Founder and Software Engineer',
-        photo: 'Michał Gapiński.png',
-        socialText: '@mikegapinski',
-        socialUrl: 'https:/),/twitter.com/mikegapinski',
-      ),
-      talkTitle:
-          'Embedded Flutter on Raspberry Pi 5: Simplification of Daily E-Commerce Operations',
-    ),
-  ),
-  simon(
-    Presentation(
-      host: Host(
-        name: 'Simon Auer',
-        title: 'CEO at marqably',
-        photo: 'Simon Auer.jpg',
-        socialText: '@SimonEritsch',
-        socialUrl: 'https://twitter.com/SimonEritsch',
-      ),
-      talkTitle: 'Quick Wins - how to make your app more accessible',
-    ),
-  ),
-  jochum(
-    Presentation(
-      host: Host(
-        name: 'Jochum van der Ploeg',
-        title: 'Senior Open Source Engineer at Very Good Ventures',
-        photo: 'Jochum van der Ploeg.jpeg',
-        socialText: '@wolfenrain',
-        socialUrl: 'https://twitter.com/wolfenrain',
-      ),
-      talkTitle: 'How big are macros really?',
-    ),
-  ),
-  alexandre(
-    Presentation(
-      host: Host(
-        name: 'Alexandre Moureaux',
-        title: 'Performance Expert at BAM',
-        photo: 'Alexandre Moureaux.jpeg',
-        socialText: '@almouro',
-        socialUrl: 'https://twitter.com/almouro',
-      ),
-      talkTitle: 'Flutter & Threads',
-    ),
-  ),
-  raouf(
-    Presentation(
-      host: Host(
-        name: 'Raouf Rahiche',
-        title: 'Software Engineer at EasyA',
-        photo: 'Raouf Rahiche.jpeg',
-        socialText: '@raoufrahiche',
-        socialUrl: 'https://x.com/raoufrahiche',
-      ),
-      talkTitle: 'A closer look at the blur effect in Flutter',
-    ),
-  ),
-  cagatay(
+  luan(
     Workshop(
       host: Host(
-        name: 'Çağatay Ulusoy',
-        title: 'Flutter Competence Lead at Wolt',
-        photo: 'Çağatay Ulusoy.jpg',
-        socialText: '@ulusoyapps',
-        socialUrl: 'https://twitter.com/ulusoyapps',
-      ),
-      talkTitle:
-          'Advanced Flutter Navigation: Mastering Declarative Navigation',
-    ),
-  ),
-  alfredo(
-    Workshop(
-      host: Host(
-        name: 'Alfredo Bautista Santos',
-        title: 'Flutter developer at Greenflux',
-        photo: 'Alfredo Bautista Santos.png',
-        socialText: '@alfredobs97',
-        socialUrl: 'https://twitter.com/alfredobs97',
-      ),
-      talkTitle: 'Flutter + Gemini: Your AI App Development Launchpad',
-    ),
-  ),
-  muhammed(
-    Workshop(
-      host: Host(
-        name: 'Muhammed Salih Güler',
-        title: 'Senior Developer Advocate at AWS',
-        photo: 'Muhammed Salih Güler.png',
-        socialText: '@salihgueler',
-        socialUrl: 'https://twitter.com/salihgueler',
-      ),
-      talkTitle: 'Building a Cloud-Powered Diary Application with Flutter',
-    ),
-  ),
-  dominik(
-    Presentation(
-      host: Host(
-        name: 'Dominik Roszkowski',
-        title: 'Tech Lead at Visible, GDE in Flutter',
-        photo: 'Dominik Roszkowski.jpeg',
-        socialText: '@OrestesGaolin',
-        socialUrl: 'https://x.com/OrestesGaolin',
-      ),
-      talkTitle: 'Native Background Processing with Flutter',
-    ),
-  ),
-  jochum2(
-    Workshop(
-      host: Host(
-        name: 'Jochum van der Ploeg',
-        title: 'Senior Open Source Engineer at Very Good Ventures',
-        photo: 'Jochum van der Ploeg.jpeg',
-        socialText: '@wolfenrain',
-        socialUrl: 'https://twitter.com/wolfenrain',
+        name: 'Luan Nico',
+        title: 'Software Engineer @ Faire',
+        photo: 'Luan Nico.jpg',
+        socialText: 'https://luan.xyz/',
+        socialUrl: 'https://luan.xyz/',
       ),
       coHost: Host(
-        name: 'Mike Diarmid',
-        title: 'CTO & Co-Founder @ Invertase',
-        photo: 'Mike Diarmid.jpg',
-        socialText: '@mikediarmid',
-        socialUrl: 'https://twitter.com/mikediarmid',
+        name: 'Jochum van der Ploeg',
+        title: 'Software Engineer @ FlutterFlow',
+        photo: 'Jochum van der Ploeg.jpeg',
+        socialText: '@wolfenrain',
+        socialUrl: 'https://twitter.com/wolfenrain',
       ),
-      talkTitle:
-          'Learn how to build real-time games with Flutter and Dart Frog',
+      talkTitle: 'Flame 3D - Hands-On Workshop',
     ),
   ),
   lucas(
@@ -353,38 +157,159 @@ enum PreMadeSpeakerCards implements PreMadeCardData {
       host: Host(
         name: 'Lucas Josefiak',
         title: 'Co-Founder & CEO of Widgetbook',
-        photo: 'Lucas Josefiak.png',
+        photo: 'Lucas Josefiak.jpeg',
         socialText: '@LucasJosefiak',
         socialUrl: 'https://twitter.com/LucasJosefiak',
       ),
       coHost: Host(
         name: 'Jens Horstmann',
         title: 'Co-Founder & CTO of Widgetbook',
-        photo: 'Jens Horstmann.png',
+        photo: 'Jens Horstmann.jpeg',
         socialText: '@jens_hor',
         socialUrl: 'https://twitter.com/jens_hor',
       ),
+      talkTitle: 'Build, organize, and review your widgets with Widgetbook',
+    ),
+  ),
+  pooja(
+    Workshop(
+      host: Host(
+        name: 'Pooja Bhaumik',
+        title: 'Developer Advocate @ FlutterFlow',
+        photo: 'Pooja Bhaumik.png',
+        socialText: '@pooja_bhaumik',
+        socialUrl: 'https://x.com/pooja_bhaumik',
+      ),
+      talkTitle: 'Building Flutter Packages & Modules Visually',
+    ),
+  ),
+  elias(
+    Presentation(
+      host: Host(
+        name: 'Elias Elfarri',
+        title: 'App Lead @ Fink',
+        photo: 'Elias Elfarri.jpeg',
+        socialText: 'linkedin.com/in/elias-elfarri',
+        socialUrl: 'https://www.linkedin.com/in/elias-elfarri/',
+      ),
+      talkTitle: 'Either This or That: Expressive Error Handling in Dart',
+    ),
+  ),
+  albert(
+    Presentation(
+      host: Host(
+        name: 'Albert Wolszon',
+        title: 'Senior Flutter Developer',
+        photo: 'Albert Wolszon.jpg',
+        socialText: '@albert_wolszon',
+        socialUrl: 'https://x.com/albert_wolszon',
+      ),
       talkTitle:
-          'Simplify Design Systems and Designer/Developer Collaboration with Widgetbook',
+          'How to write a button if there was no Material (or Cupertino)',
+    ),
+  ),
+  jaime(
+    Presentation(
+      host: Host(
+        name: 'Jamie Kerber',
+        title: 'Senior Software Engineer, consulting @ Very Good Ventures',
+        photo: 'Jamie Kerber.jpeg',
+        socialText: '@kerberjg.bsky.social',
+        socialUrl: 'https://bsky.app/profile/kerberjg.bsky.social',
+      ),
+      talkTitle: 'The Flutter Grimoire: A Practical Guide to Your First PR',
+    ),
+  ),
+  anna(
+    Presentation(
+      host: Host(
+        name: 'Anna Leushchenko',
+        title: 'Senior Staff Engineer / Engineering Manager',
+        photo: 'Anna Leushchenko.png',
+        socialText: '@annaleushchenko',
+        socialUrl: 'https://x.com/annaleushchenko',
+      ),
+      talkTitle: 'Behind the @ – Dart Annotations in Depth',
+    ),
+  ),
+  ingvild(
+    Presentation(
+      host: Host(
+        name: 'Ingvild Sandstad',
+        title: 'Senior developer @ Giant Leap Technologies',
+        photo: 'Ingvild Sandstad.jpeg',
+        socialText: 'linkedin.com/in/ingvild-sandstad-1b7931211',
+        socialUrl: 'https://www.linkedin.com/in/ingvild-sandstad-1b7931211/',
+      ),
+      talkTitle: 'Using the MultiChildRenderObjectWidget',
+    ),
+  ),
+  enzo(
+    Presentation(
+      host: Host(
+        name: 'Enzo Conty',
+        title: 'CTO @ Ezymob',
+        photo: 'Enzo Conty.jpeg',
+        socialText: '@EnzoConty',
+        socialUrl: 'https://x.com/EnzoConty',
+      ),
+      talkTitle: 'Making your app WCAG 3.0 compliant in 40 minutes!',
+    ),
+  ),
+  rudolfs(
+    Presentation(
+      host: Host(
+        name: 'Rūdolfs Agris Stilve',
+        title: 'Software Engineer @ HackMotion',
+        photo: 'Rudolfs Stilve.jpg',
+        socialText: 'https://toot.lv/@dankons',
+        socialUrl: 'https://toot.lv/@dankons',
+      ),
+      talkTitle: 'Is your app faster with "const"?',
+    ),
+  ),
+  martin(
+    Presentation(
+      host: Host(
+        name: 'Martin Olsson',
+        title: 'Lead App & UI Engineer @ Candela',
+        photo: 'Martin Olsson.jpeg',
+        socialText: 'linkedin.com/in/martinolsson',
+        socialUrl: 'https://www.linkedin.com/in/martinolsson/',
+      ),
+      talkTitle:
+          'Flutter Goes to Sea - Building Next Generation Marine Interfaces in Flutter',
+    ),
+  ),
+  mangirdas(
+    Presentation(
+      host: Host(
+        name: 'Mangirdas Kazlauskas',
+        title: 'Mobile Tech Lead @ Billo',
+        photo: 'Mangirdas Kazlauskas.png',
+        socialText: '@mkobuolys',
+        socialUrl: 'https://x.com/mkobuolys',
+      ),
+      talkTitle: 'Slides Karaoke 2.0: Generating presentations on the fly',
     ),
   ),
   moritz(
     Workshop(
       host: Host(
-        name: 'Moritz Theis & Payam Zahedi',
-        title: 'CEO at Snapp X',
-        photo: 'Moritz Theis.JPG',
+        name: 'Moritz Theis',
+        title: 'CEO @ Snapp X',
+        photo: 'Moritz Theis.png',
         socialText: '@MoritzTheis',
         socialUrl: 'https://twitter.com/MoritzTheis',
       ),
       coHost: Host(
-        name: 'Payam Zahedi',
-        title: 'Senior Software Engineer at Snapp X',
-        photo: 'Payam Zahedi.png',
-        socialText: '@payamzahedi95',
-        socialUrl: 'https://twitter.com/payamzahedi95',
+        name: 'Alexander Thiele',
+        title: 'Head of Engineering',
+        photo: 'Alexander Thiele.png',
+        socialText: '@athiele_',
+        socialUrl: 'https://x.com/athiele_',
       ),
-      talkTitle: 'Beyond Mobile: Powering Embedded Devices with Flutter',
+      talkTitle: 'Build Your Own Flutter AI Sidekick',
     ),
   ),
   ;

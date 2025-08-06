@@ -13,6 +13,12 @@ enum SponsorCards implements PreMadeCardData {
     url: 'https://serverpod.dev/',
     sponsorLevel: SponsorLevel.gold,
   ),
+  leanCode(
+    name: 'LeanCode',
+    logo: 'leancode.png',
+    url: 'https://leancode.co/',
+    sponsorLevel: SponsorLevel.silver,
+  ),
   flutter(
     name: 'Flutter',
     logo: 'flutter.png',
@@ -42,12 +48,6 @@ enum SponsorCards implements PreMadeCardData {
     logo: 'svg/skandia.svg',
     url: 'https://www.skandia.se/',
     sponsorLevel: SponsorLevel.silver,
-  ),
-  leanCode(
-    name: 'LeanCode',
-    logo: 'leancode.png',
-    url: 'https://leancode.co/',
-    sponsorLevel: SponsorLevel.gold,
   ),
   blueFire(
     name: 'Blue Fire',
