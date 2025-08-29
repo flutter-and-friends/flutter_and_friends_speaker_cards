@@ -1,23 +1,11 @@
 import 'package:ff_card/ff_card.dart';
 
 enum SponsorCards implements PreMadeCardData {
-  rebelAppStudio(
-    name: 'Rebel App Studio',
-    logo: 'rebelappstudio.png',
-    url: 'https://rebelappstudio.com/',
-    sponsorLevel: SponsorLevel.streaming,
-  ),
-  serverpod(
-    name: 'Serverpod',
-    logo: 'serverpod.png',
-    url: 'https://serverpod.dev/',
-    sponsorLevel: SponsorLevel.gold,
-  ),
-  leanCode(
-    name: 'LeanCode',
-    logo: 'leancode.png',
-    url: 'https://leancode.co/',
-    sponsorLevel: SponsorLevel.silver,
+  appshack(
+    name: 'Appshack',
+    logo: 'svg/appshack.svg',
+    url: 'https://appshack.se/',
+    sponsorLevel: SponsorLevel.platinum,
   ),
   flutter(
     name: 'Flutter',
@@ -25,22 +13,10 @@ enum SponsorCards implements PreMadeCardData {
     url: 'https://flutter.dev/',
     sponsorLevel: SponsorLevel.gold,
   ),
-  hackberry(
-    name: 'Hackberry',
-    logo: 'hackberry.png',
-    url: 'https://www.hackberry.se/',
-    sponsorLevel: SponsorLevel.platinum,
-  ),
-  codemagic(
-    name: 'CodeMagic',
-    logo: 'svg/codemagic.svg',
-    url: 'https://codemagic.io/',
-    sponsorLevel: SponsorLevel.gold,
-  ),
-  invertase(
-    name: 'Invertase',
-    logo: 'invertase.png',
-    url: 'https://invertase.io/',
+  serverpod(
+    name: 'Serverpod',
+    logo: 'serverpod.png',
+    url: 'https://serverpod.dev/',
     sponsorLevel: SponsorLevel.gold,
   ),
   skandia(
@@ -48,6 +24,36 @@ enum SponsorCards implements PreMadeCardData {
     logo: 'svg/skandia.svg',
     url: 'https://www.skandia.se/',
     sponsorLevel: SponsorLevel.silver,
+  ),
+  leanCode(
+    name: 'LeanCode',
+    logo: 'leancode.png',
+    url: 'https://leancode.co/',
+    sponsorLevel: SponsorLevel.silver,
+  ),
+  invertase(
+    name: 'Invertase',
+    logo: 'invertase.png',
+    url: 'https://invertase.io/',
+    sponsorLevel: SponsorLevel.silver,
+  ),
+  faire(
+    name: 'Faire',
+    logo: 'svg/faire.svg',
+    url: 'https://www.faire.com/',
+    sponsorLevel: SponsorLevel.silver,
+  ),
+  rebelAppStudio(
+    name: 'Rebel App Studio',
+    logo: 'rebelappstudio.png',
+    url: 'https://rebelappstudio.com/',
+    sponsorLevel: SponsorLevel.streaming,
+  ),
+  posthog(
+    name: 'Posthog',
+    logo: 'svg/posthog.svg',
+    url: 'https://posthog.com/',
+    sponsorLevel: SponsorLevel.party,
   ),
   blueFire(
     name: 'Blue Fire',
@@ -60,30 +66,6 @@ enum SponsorCards implements PreMadeCardData {
     logo: 'done.png',
     url: 'https://doneservices.se',
     sponsorLevel: SponsorLevel.togetherWith,
-  ),
-  appshack(
-    name: 'Appshack',
-    logo: 'svg/appshack.svg',
-    url: 'https://appshack.se/',
-    sponsorLevel: SponsorLevel.platinum,
-  ),
-  dcm(
-    name: 'DCM',
-    logo: 'svg/dcm.svg',
-    url: 'https://dcm.dev/',
-    sponsorLevel: SponsorLevel.silver,
-  ),
-  aws(
-    name: 'AWS Amplify',
-    logo: 'amplify.png',
-    url: 'https://aws.amazon.com/amplify/',
-    sponsorLevel: SponsorLevel.gold,
-  ),
-  matpriskollen(
-    name: 'Matpriskollen',
-    logo: 'matpriskollen.png',
-    url: 'https://matpriskollen.se/',
-    sponsorLevel: SponsorLevel.silver,
   ),
   ;
 
@@ -117,6 +99,7 @@ enum SponsorLevel {
   gold('Gold sponsor'),
   silver('Silver sponsor'),
   streaming('Streaming sponsor'),
+  party('Party sponsor'),
   togetherWith('Together with'),
   ;
 
